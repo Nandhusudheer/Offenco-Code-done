@@ -1,0 +1,6 @@
+Name = input("enter the Name :")
+Course = input ("Enter the Course :")
+College = input("ente the College :")
+print(f"Student :{Name}")
+print(f"Course :{Course}")
+print(f"College :{College}")

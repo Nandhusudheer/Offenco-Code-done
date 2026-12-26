@@ -1,0 +1,5 @@
+P = int(input("enter the principal value :"))
+R = int(input("enter the Rate :"))
+T = int(input("enter the time : "))
+SI =int((P * R * T)/100)
+print(f"Simple Interest : {SI}")
